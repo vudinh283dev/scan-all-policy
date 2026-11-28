@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Scan All (Chính sách Quyền riêng tư)</title>
+  <style>
+    :root {
+      --bg: #070d18;
+      --card: #10192b;
+      --border: #1e2d48;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --emerald: #34d399;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 56px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      background: radial-gradient(circle at top center, #0c2240 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 840px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+    }
+    h1 { margin: 0; font-size: 1.75rem; color: #ffffff; }
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--emerald);
+      background: rgba(52, 211, 153, 0.12);
+      border: 1px solid rgba(52, 211, 153, 0.35);
+    }
+    .lang-nav { display: flex; gap: 10px; margin-bottom: 24px; }
+    .lang-nav a {
+      text-decoration: none;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 6px 14px;
+      border-radius: 10px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+    h2 { margin-top: 28px; margin-bottom: 10px; font-size: 1.18rem; color: var(--accent); }
+    p, li { color: #cbd5e1; font-size: 0.98rem; }
+    ul { padding-left: 20px; }
+    .box {
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 16px 0;
+    }
+    hr { border: none; border-top: 1px solid var(--border); margin: 36px 0; }
+    .footer { margin-top: 28px; font-size: 0.88rem; color: var(--muted); }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div>
+        <h1>Privacy Policy — Scan All</h1>
+        <div style="color: var(--muted); font-size: 0.92rem; margin-top: 4px;">
+          Package ID: <code>com.congtyai.scanall</code> · Developer: <strong>Tingdev</strong> · Updated: 2026-11-28
+        </div>
+      </div>
+      <span class="badge">Documents 100% On-Device · 7-Day Ad-Free Trial</span>
+    </div>
+
+    <div class="lang-nav">
+      <a href="#vi">Tiếng Việt</a>
+      <a href="#en">English</a>
+    </div>
+
+    <section id="vi">
+      <h2>1. Chính Sách Quyền Riêng Tư (Tiếng Việt)</h2>
+      <p>
+        <strong>Scan All</strong> (<code>com.congtyai.scanall</code>) được phát triển bởi <strong>Tingdev</strong> nhằm giúp người dùng quét tài liệu, ghép 2 mặt CCCD/Thẻ 1:1 lên A4 và ký tên PDF với tiêu chuẩn bảo mật tài liệu cục bộ trên thiết bị.
+      </p>
+
+      <div class="box">
+        <strong>Cam kết bảo vệ tài liệu:</strong> Mọi hình ảnh giấy tờ, CCCD, hợp đồng, chữ ký tay và tệp PDF đều được xử lý và lưu trữ <strong>100% cục bộ trên điện thoại của bạn</strong>. Ứng dụng <strong>KHÔNG</strong> tải lên, đồng bộ hay chia sẻ bất kỳ nội dung giấy tờ hoặc chữ ký nào ra máy chủ bên ngoài.
+      </div>
+
+      <h2>2. Dữ liệu, Quyền truy cập &amp; Dịch vụ tích hợp</h2>
+      <ul>
+        <li><strong>Quét tài liệu cục bộ (Google ML Kit Document Scanner):</strong> Toàn bộ quá trình nhận diện góc giấy, cắt xoay, lọc nét và ghép 2 mặt thẻ 1:1 lên khổ A4 diễn ra ngay trên thiết bị.</li>
+        <li><strong>Ảnh từ thư viện (Android Photo Picker):</strong> Chỉ đọc đúng những bức ảnh do bạn chủ động chọn; ứng dụng <strong>không</strong> xin quyền đọc toàn bộ thư viện ảnh (<code>READ_MEDIA_IMAGES</code>) hay bộ nhớ ngoài (<code>MANAGE_EXTERNAL_STORAGE</code>).</li>
+        <li><strong>Xuất &amp; Chia sẻ PDF (Android SAF &amp; FileProvider):</strong> Tệp PDF tạo bằng Android <code>PdfDocument</code> (0 watermark) được lưu vào bộ nhớ riêng của app hoặc thư mục bạn chọn qua SAF, với <code>allowBackup="false"</code> để ngăn tự động sao lưu lên đám mây.</li>
+        <li><strong>Khóa sinh trắc học (<code>USE_BIOMETRIC</code>):</strong> Tùy chọn khóa thư viện tài liệu bằng vân tay/khuôn mặt qua hệ thống Android; dữ liệu sinh trắc học không bao giờ rời khỏi phần cứng bảo mật của máy.</li>
+        <li><strong>Thanh toán Google Play (<code>Google Play Billing</code>):</strong> Dùng để xử lý giao dịch nâng cấp gói Vĩnh viễn một lần (<code>scanall_lifetime_pro</code>) và khôi phục giao dịch đã mua. Thông tin thanh toán được xử lý trực tiếp và bảo mật bởi Google Play.</li>
+        <li><strong>Quảng cáo Google AdMob (sau 7 ngày dùng thử):</strong> Trong 7 ngày đầu tiên và với tài khoản đã mua gói Vĩnh viễn, ứng dụng không hiển thị quảng cáo. Nếu người dùng tiếp tục dùng miễn phí sau ngày thứ 7 mà chưa nâng cấp, <strong>Google AdMob SDK</strong> sẽ hiển thị quảng cáo (Banner / toàn màn hình sau khi xuất PDF) và có thể sử dụng mã nhận dạng quảng cáo (Advertising ID) theo <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Chính sách của Google</a>. Quảng cáo không bao giờ truy cập vào tệp PDF hoặc ảnh giấy tờ của bạn.</li>
+      </ul>
+
+      <h2>3. Liên hệ hỗ trợ</h2>
+      <p>
+        Mọi thắc mắc về quyền riêng tư hoặc khôi phục giao dịch, vui lòng liên hệ nhà phát triển <strong>Tingdev</strong> qua email:
+        <a href="mailto:vudinh283dev@gmail.com">vudinh283dev@gmail.com</a>.
+      </p>
+    </section>
+
+    <hr />
+
+    <section id="en">
+      <h2>1. Privacy Policy (English)</h2>
+      <p>
+        <strong>Scan All</strong> (<code>com.congtyai.scanall</code>), developed by <strong>Tingdev</strong>, is an offline-first document scanner, 1:1 two-sided ID card A4 composer, and PDF signer designed to keep your sensitive files strictly on your device.
+      </p>
+
+      <div class="box">
+        <strong>On-Device Document Guarantee:</strong> All scanned documents, ID card photos, handwritten signatures, and exported PDFs are processed and stored <strong>100% locally on your phone</strong>. Scan All <strong>NEVER</strong> uploads, syncs, or shares your document files or signatures to any external server.
+      </div>
+
+      <h2>2. Permissions, Processing &amp; Third-Party Services</h2>
+      <ul>
+        <li><strong>On-Device Scanning &amp; PDF Generation:</strong> Edge detection, enhancement filters, 1:1 two-sided ID card layout on A4, hand signatures, and diagonal "Copy Only" watermarks run locally on your phone.</li>
+        <li><strong>System Photo Picker Only:</strong> Uses Android's official Photo Picker so Scan All only reads images you explicitly pick (no <code>READ_MEDIA_IMAGES</code> and no <code>MANAGE_EXTERNAL_STORAGE</code>).</li>
+        <li><strong>SAF &amp; Local Vault (<code>allowBackup="false"</code>):</strong> Exported PDFs stay in app-private storage or the folder you choose via Android SAF; automatic cloud backup is disabled.</li>
+        <li><strong>Optional Biometric Lock (<code>USE_BIOMETRIC</code>):</strong> Uses Android <code>BiometricPrompt</code>; raw biometric credentials remain solely inside Android OS hardware security.</li>
+        <li><strong>Google Play Billing:</strong> Used exclusively to process the optional one-time Lifetime Pro upgrade (<code>scanall_lifetime_pro</code>) and restore purchases via Google Play.</li>
+        <li><strong>Google AdMob (Only After 7-Day Trial Ends):</strong> The first 7 days are 100% ad-free, and Lifetime Pro users remain ad-free forever. If unpaid use continues after day 7, <strong>Google AdMob</strong> serves ads and may collect Advertising ID and diagnostic signals per <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>. AdMob has zero access to your local documents or PDFs.</li>
+      </ul>
+
+      <h2>3. Contact</h2>
+      <p>
+        For privacy inquiries or purchase support, please contact <strong>Tingdev</strong> at:
+        <a href="mailto:vudinh283dev@gmail.com">vudinh283dev@gmail.com</a>.
+      </p>
+    </section>
+
+    <div class="footer">
+      © 2026 Tingdev — Scan All (<code>com.congtyai.scanall</code>). On-Device Document &amp; ID Scanner.
+    </div>
+  </div>
+</body>
+</html>
